@@ -8,6 +8,6 @@
 # A +cu128 pin can only be satisfied from the PyTorch index.
 # For CUDA 13 drivers (580 or newer) use requirements/cuda13.txt instead.
 --extra-index-url https://download.pytorch.org/whl/cu128
-torch==2.11.0+cu128
+torch==2.13.0
 torchaudio==2.11.0+cu128
 onnxruntime-gpu>=1.17
